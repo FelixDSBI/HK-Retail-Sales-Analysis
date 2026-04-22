@@ -1,0 +1,4 @@
+pandas
+matplotlib
+seaborn
+openpyxl  # 如果需要處理 XLSX 備用
